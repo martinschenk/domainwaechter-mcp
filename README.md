@@ -37,7 +37,7 @@ A check runs only after the operator proves control of the domain and confirms a
 
 ## Limits
 
-Three new analyses per account and month are free; repeated analyses of the same domain within 30 days are served from cache. After that each analysis is paid from prepaid credit that you add yourself in the browser. No tool moves money.
+Three new analyses per account and month are free; every analysis you start counts, including a re-check after a fix; earlier results stay available. After that each analysis is paid from prepaid credit that you add yourself in the browser. No tool moves money.
 
 ## Links
 
