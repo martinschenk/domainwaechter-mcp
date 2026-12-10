@@ -24,6 +24,8 @@ The server only looks at publicly reachable information, from outside. It never 
 - **Claude Code:** `claude mcp add --transport http domainwaechter https://www.domainwaechter.de/api/v1/mcp`
 - **Claude Code plugin:** `/plugin marketplace add martinschenk/domainwaechter-mcp`, then `/plugin install domainwaechter@domainwaechter`
 
+Claude Code: if you ask your assistant to set this up, it will hand you the `claude mcp add` command above to run yourself. Then run `/mcp`, choose the server and sign in. Afterwards tell the assistant "connected, please continue" (or restart with `claude --continue`); it does not notice the sign-in on its own.
+
 See [llms-install.md](llms-install.md) for step-by-step setup.
 
 ## Verifying a domain
