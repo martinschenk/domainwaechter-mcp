@@ -22,6 +22,7 @@ The server only looks at publicly reachable information, from outside. It never 
 - **Claude:** Settings, Connectors, add custom connector, paste the endpoint URL.
 - **ChatGPT, Mistral Le Chat, Perplexity, Grok and other clients with remote MCP:** add the endpoint URL as a remote MCP server; the client handles registration and sign-in.
 - **Claude Code:** `claude mcp add --transport http domainwaechter https://www.domainwaechter.de/api/v1/mcp`
+  Spanish market: `claude mcp add --transport http itvweb https://www.itvweb.es/api/v1/mcp`. Which endpoint to use depends on the service the person names (Domainwächter or ITV web), not on the domain being checked: any domain can be checked on either.
 - **Claude Code plugin:** `/plugin marketplace add martinschenk/domainwaechter-mcp`, then `/plugin install domainwaechter@domainwaechter`
 
 Claude Code: if you ask your assistant to set this up, it will hand you the `claude mcp add` command above to run yourself. Then run `/mcp`, choose the server and sign in. Afterwards tell the assistant "connected, please continue" (or restart with `claude --continue`); it does not notice the sign-in on its own.
